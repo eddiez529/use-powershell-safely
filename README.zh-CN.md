@@ -140,8 +140,9 @@ receipt 与 managed 状态；新任务加载和模型行为仍未验证，详见
 - 产品设计与状态：[`docs/skills/use-powershell-safely/`](docs/skills/use-powershell-safely/)
 - 评估 case 与 fixture：[`evals/`](evals/README.md)
 - 独立验证：[`scripts/check_repository.py`](scripts/check_repository.py)
-- 来源映射：[`PROVENANCE.md`](PROVENANCE.md) 与
-  [`provenance/source-map.json`](provenance/source-map.json)
+- 来源映射：[`PROVENANCE.md`](PROVENANCE.md)、
+  [当前映射](provenance/source-map-v0.3.6.json)与
+  [冻结历史映射](provenance/source-map.json)
 
 ## 托管安装、更新与回退
 

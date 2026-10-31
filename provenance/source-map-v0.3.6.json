@@ -98,8 +98,8 @@
           "source_path": "docs/skills/use-powershell-safely/README.zh-CN.md"
         }
       ],
-      "target_normalized_sha256": "fb9cd93bb4b159c6a1c47742f823527219985bdcbfb075ff6f224fa03d53b122",
-      "target_sha256": "fb9cd93bb4b159c6a1c47742f823527219985bdcbfb075ff6f224fa03d53b122",
+      "target_normalized_sha256": "3d0d5b99d69244ce2fd4cf87bce223172502a5b309a1ef79346c3d7852c91121",
+      "target_sha256": "3d0d5b99d69244ce2fd4cf87bce223172502a5b309a1ef79346c3d7852c91121",
       "transform": "Repository-native 0.3.6 entrypoint or required consumer update; original source identity retained"
     },
     {
