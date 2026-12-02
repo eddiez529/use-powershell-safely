@@ -83,8 +83,8 @@
           "source_path": "docs/skills/use-powershell-safely/README.md"
         }
       ],
-      "target_normalized_sha256": "1c827a972d101063c4721a94af88f6161ba1315ebd90c921da92aba59666149c",
-      "target_sha256": "1c827a972d101063c4721a94af88f6161ba1315ebd90c921da92aba59666149c",
+      "target_normalized_sha256": "27261ae535e34d4a78fd832daae50bee994c8c897b2fefb7c77cedb4282bcb68",
+      "target_sha256": "27261ae535e34d4a78fd832daae50bee994c8c897b2fefb7c77cedb4282bcb68",
       "transform": "Repository-native 0.3.6 entrypoint or required consumer update; original source identity retained"
     },
     {
@@ -98,8 +98,8 @@
           "source_path": "docs/skills/use-powershell-safely/README.zh-CN.md"
         }
       ],
-      "target_normalized_sha256": "3d0d5b99d69244ce2fd4cf87bce223172502a5b309a1ef79346c3d7852c91121",
-      "target_sha256": "3d0d5b99d69244ce2fd4cf87bce223172502a5b309a1ef79346c3d7852c91121",
+      "target_normalized_sha256": "699bb5f07234b4148bbe32f0841153999ab10c0bfa0572a31737457b53430119",
+      "target_sha256": "699bb5f07234b4148bbe32f0841153999ab10c0bfa0572a31737457b53430119",
       "transform": "Repository-native 0.3.6 entrypoint or required consumer update; original source identity retained"
     },
     {

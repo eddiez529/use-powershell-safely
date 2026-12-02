@@ -2,6 +2,8 @@
 
 [简体中文](README.zh-CN.md)
 
+> Current development continues in [Eddiez Skills](https://github.com/eddiez529/eddiez-skills/blob/main/docs/skills/use-powershell-safely/README.md). Existing releases and installation instructions remain here.
+
 See [GitHub Releases](https://github.com/junwei529/use-powershell-safely/releases) for the latest published version and [State](docs/skills/use-powershell-safely/STATE.md) for source, installation and publication evidence.
 
 **Help AI run commands correctly on Windows.**

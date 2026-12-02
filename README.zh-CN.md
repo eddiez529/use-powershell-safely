@@ -2,6 +2,8 @@
 
 [English](README.md)
 
+> 后续开发在 [Eddiez Skills](https://github.com/eddiez529/eddiez-skills/blob/main/docs/skills/use-powershell-safely/README.zh-CN.md) 进行。历史版本和原安装说明仍保留在此。
+
 最新正式版本见 [GitHub Releases](https://github.com/junwei529/use-powershell-safely/releases)；源码、安装与发布证据见 [State](docs/skills/use-powershell-safely/STATE.md)。
 
 **帮助 AI 在 Windows 上把命令执行对。**
