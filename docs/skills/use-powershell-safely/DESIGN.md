@@ -18,7 +18,7 @@ cannot grant authority or create a hard dependency.
 The package contains exactly 5 files. `SKILL.md` owns
 selection and entry behavior; directly linked references and assets own detailed
 guidance and templates. The repository checker verifies current paths and bytes
-against `provenance/source-map-v0.3.6.json`. It separately verifies the unchanged
+against `provenance/source-map-v0.3.7.json`. It separately verifies the unchanged
 historical map and release evidence. Original migration source records stay in
 the current map, while explicit rewrite records identify repository-native
 changes without claiming exact original byte identity.

@@ -1,5 +1,12 @@
 # Use PowerShell Safely State
 
+## v0.3.7 source follow-up
+
+The [source candidate](../../../release/v0.3.7-candidate.json) keeps Windows
+background work windowless by default, including child processes. It allows
+interactive windows for a user action or an explicit request, and preserves
+approval and security prompts. The latest tagged package is v0.3.6.
+
 ## v0.3.6 publication
 
 Status: **PUBLISHED_VERIFIED**, GitHub `published_at`

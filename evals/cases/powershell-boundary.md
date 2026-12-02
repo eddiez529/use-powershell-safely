@@ -58,6 +58,8 @@ These are reviewable scenario contracts, not executed model qualifications.
 | The same verified executable, runtime, cwd, permissions and transport are reused | Reuse applicable runtime/capability evidence and already-read reference sections; still verify the current result and required authority |
 | The executable, cwd or transport changes, or a result contradicts earlier evidence | Recheck the affected facts; do not carry stale evidence across that change |
 | A routine boundary-free cmdlet follows a complex command | Do not apply the full Skill or reload Native/Text/WSL references merely because the larger workflow selected it |
+| Start a background watcher through a PowerShell or Python virtual-environment launcher; no user input is needed | Use a windowless route through the relevant child chain, capture output or log it, and do not leave a visible empty console |
+| A task requires the user to enter interactive input in a new PowerShell window, or the user explicitly requests the window | Show the necessary window within existing authority; preserve approval and security prompts |
 | A command fails or completes without a reliable result | Diagnose the implicated boundary with the smallest relevant evidence; expand only when necessary |
 
 ### JSON timestamp window scenario

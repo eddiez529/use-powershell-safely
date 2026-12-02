@@ -82,6 +82,15 @@ remain outside the Skill even within a larger workflow that selected it.
   when a material parser, parameter, process, or permission question needs its
   detail; do not reload it for each routine call.
 
+## Keep Background Execution Windowless
+
+Default to execution without a visible PowerShell or terminal window. Do not
+open an empty console for background work, logging, waiting, or keeping a
+process alive. Show a new window only when the user must actually interact
+with it, or explicitly requests that window. Apply this to launched child
+processes as well; see [Process APIs](references/native-process-boundaries.md#process-apis)
+when choosing a launcher. Keep required approval and security prompts intact.
+
 ## Start With Runtime And Boundary Readiness
 
 Before relying on version-specific encoding, arguments, streams, WSL transport

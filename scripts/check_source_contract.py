@@ -8,8 +8,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 PACKAGE = ROOT / "skills" / "use-powershell-safely"
-CURRENT_CANDIDATE = ROOT / "release" / "v0.3.6-candidate.json"
-CURRENT_PACKAGE_TREE = "3e5e3f6463ad582e1279a94e27c36b07225127e2"
+CURRENT_CANDIDATE = ROOT / "release" / "v0.3.7-candidate.json"
+CURRENT_PACKAGE_TREE = "30a33221ee2da12dbb9e51867e8edb037e64db57"
 HISTORICAL_PACKAGE_TREE = "7e10775d423bfb08bc4ad6388875b7277ce3c18c"
 HISTORICAL_MAP_SHA256 = "87d150637f20beaa802c69dfd7621214ace939522274943733f4d3517be74204"
 CANDIDATE = ROOT / "release" / "v0.3.0-candidate.json"
@@ -121,7 +121,7 @@ def check_current_candidate(value, package_tree, package_hashes):
         "schema": "use-powershell-safely-local-release-candidate/v1",
         "product": "use-powershell-safely",
         "public_identity": "junwei529/use-powershell-safely",
-        "version": "0.3.6",
+        "version": "0.3.7",
         "candidate_state": "SOURCE_READY_FOR_ASSESSMENT",
         "package": {
             "path": "skills/use-powershell-safely",

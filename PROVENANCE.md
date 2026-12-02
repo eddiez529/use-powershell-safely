@@ -1,5 +1,12 @@
 # Provenance And Transformation Boundary
 
+## v0.3.7 source follow-up
+
+The [source candidate](release/v0.3.7-candidate.json) changes the Skill
+entrypoint and the Native Process Boundaries reference. The
+[current source map](provenance/source-map-v0.3.7.json) retains the original
+migration lineage and records the windowless launch guidance.
+
 ## v0.3.6 publication identity
 
 The reviewed source commit `ac5e422cf1732d50e5b0ac6a54805039ba98a108`

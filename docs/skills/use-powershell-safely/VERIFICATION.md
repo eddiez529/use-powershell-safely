@@ -1,5 +1,12 @@
 # Use PowerShell Safely Verification
 
+## v0.3.7 source follow-up
+
+Run the SOURCE contract and repository inventory checks. The current
+[boundary case](../../../evals/cases/powershell-boundary.md) includes separate
+background and interactive launch scenarios. To run the disposable lifecycle
+check for this candidate, pass --expected-version 0.3.7.
+
 ## v0.3.6 publication verification
 
 Independent R inspected the full 18-path outgoing diff, four newly tracked

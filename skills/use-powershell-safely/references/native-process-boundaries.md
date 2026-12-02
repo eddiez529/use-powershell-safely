@@ -505,8 +505,25 @@ Use the simplest structure-preserving mechanism:
 3. a `.ps1` or target-shell script for complex multi-line logic;
 4. `ProcessStartInfo.ArgumentList` when separate process control, environment,
    or redirected streams are genuinely required;
-5. `Start-Process` for an approved need such as elevation, a new window,
-   detached execution, credentials, or shell association.
+5. `Start-Process` when separate process launching is needed, retaining
+   the windowless default below and the existing authorization boundaries.
+
+Background jobs, services, watchers, non-interactive commands, and their child
+processes must run without a visible PowerShell or terminal window by default.
+Reuse an existing non-interactive execution route where suitable, and send
+necessary output to captured streams or task-appropriate logs. Logging,
+waiting, detached execution, or keeping a process alive does not justify a
+visible window. Show one only for a concrete action the user needs to perform
+there, or an explicit user request; an output-only blank console is not such
+an action. Preserve required approval and security prompts.
+
+Choose a no-window launch mechanism for the actual runtime and child-process
+chain. A hidden-window request or detached flag on an outer launcher alone
+does not establish the result for a wrapper, virtual-environment launcher,
+or later child. When that boundary is uncertain or has produced an unwanted
+window, check the relevant child launch and visible-window outcome before
+calling it windowless. Do not weaken permissions or change system-wide
+terminal settings to hide the symptom.
 
 `Start-Process -ArgumentList` joins array elements into one command-line string.
 It is not a structured argument API for complex quotes, empty strings, JSON, or

@@ -248,7 +248,7 @@ Assert-True (
 Assert-True (
     (Get-CanonicalPackageManifestSha256 -Root (
         Join-Path $repoRoot 'skills\use-powershell-safely'
-    )) -ceq '9a63cb0e97570035841aea9cab1f304c0634a34edea6bc8e86b9b57534992b3b'
+    )) -ceq '206315791cf89e5c001f0be2556333dc0ccd17afa6c002edb047243f02f4fd6c'
 ) 'The current PowerShell package manifest does not match its exact SOURCE bytes.'
 
 foreach ($case in @($readiness.pwsh_readiness_cases)) {
